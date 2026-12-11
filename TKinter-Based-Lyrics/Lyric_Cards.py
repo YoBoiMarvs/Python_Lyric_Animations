@@ -162,12 +162,11 @@ class LyricFloatApp:
     def next_x_position(self):
         # Alternate horizontal position between left and right of center
         center_x = self.screen_w // 2
-        offset = BOX_W + 60
         if self.next_side == "left":
             self.next_side = "right"
-            return center_x - offset
+            return center_x - (BOX_W + 60)
         self.next_side = "left"
-        return center_x + offset
+        return center_x + 60
 
     def flip_all(self):
         # Flip active cards back and forth between Set A (default) and Set B colors
